@@ -10,3 +10,4 @@ dist/
 .DS_Store
 /src/compiled/
 /json-input.json
+config.bat
